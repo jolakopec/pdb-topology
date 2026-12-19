@@ -1,0 +1,1274 @@
+{
+ "built": "2026-10-12",
+ "seed": 7,
+ "per_bin": 25,
+ "max_resolution": 2.5,
+ "source": "CATH latest-release cath-classification-data (files dated 2025-01-13)",
+ "chains": [
+  {
+   "pdb_id": "5X40",
+   "chain": "A",
+   "cath_domain_count": 1,
+   "cath_ranges_seqres": [
+    "13-292"
+   ],
+   "resolution": 1.45,
+   "pdb_title": "STRUCTURE OF A CBIO DIMER BOUND WITH AMPPCP",
+   "file": "test_data/benchmark_cath_s7/5X40.pdb"
+  },
+  {
+   "pdb_id": "1CXY",
+   "chain": "A",
+   "cath_domain_count": 1,
+   "cath_ranges_seqres": [
+    "6-86"
+   ],
+   "resolution": 1.65,
+   "pdb_title": "STRUCTURE AND CHARACTERIZATION OF ECTOTHIORHODOSPIRA VACUOLATA CYTOCHROME B558, A PROKARYOTIC HOMOLOGUE OF CYTOCHROME B5",
+   "file": "test_data/benchmark_cath_s7/1CXY.pdb"
+  },
+  {
+   "pdb_id": "7XRX",
+   "chain": "B",
+   "cath_domain_count": 1,
+   "cath_ranges_seqres": [
+    "4-389"
+   ],
+   "resolution": 1.88,
+   "pdb_title": "INSULIN-CLEAVING MEMBRANE PROTEASE-ICMP",
+   "file": "test_data/benchmark_cath_s7/7XRX.pdb"
+  },
+  {
+   "pdb_id": "5F82",
+   "chain": "B",
+   "cath_domain_count": 1,
+   "cath_ranges_seqres": [
+    "19-285"
+   ],
+   "resolution": 0.96,
+   "pdb_title": "APO GES-5 C69G MUTANT",
+   "file": "test_data/benchmark_cath_s7/5F82.pdb"
+  },
+  {
+   "pdb_id": "6LKK",
+   "chain": "A",
+   "cath_domain_count": 1,
+   "cath_ranges_seqres": [
+    "98-212,272-293"
+   ],
+   "resolution": 1.5,
+   "pdb_title": "TWO-COMPONENT SYSTEM PROTEIN MEDIATE SIGNAL TRANSDUCTION",
+   "file": "test_data/benchmark_cath_s7/6LKK.pdb"
+  },
+  {
+   "pdb_id": "1JOF",
+   "chain": "A",
+   "cath_domain_count": 1,
+   "cath_ranges_seqres": [
+    "1-365"
+   ],
+   "resolution": 2.5,
+   "pdb_title": "NEUROSPORA CRASSA 3-CARBOXY-CIS,CIS-MUCOANTE LACTONIZING ENZYME",
+   "file": "test_data/benchmark_cath_s7/1JOF.pdb"
+  },
+  {
+   "pdb_id": "3FP5",
+   "chain": "A",
+   "cath_domain_count": 1,
+   "cath_ranges_seqres": [
+    "1-106"
+   ],
+   "resolution": 1.61,
+   "pdb_title": "CRYSTAL STRUCTURE OF ACBP FROM MONILIOPHTHORA PERNICIOSA",
+   "file": "test_data/benchmark_cath_s7/3FP5.pdb"
+  },
+  {
+   "pdb_id": "3ZXQ",
+   "chain": "B",
+   "cath_domain_count": 1,
+   "cath_ranges_seqres": [
+    "1-124"
+   ],
+   "resolution": 1.9,
+   "pdb_title": "CRYSTAL STRUCTURE OF THE ATP-BINDING DOMAIN OF MYCOBACTERIUM TUBERCULOSIS DOST",
+   "file": "test_data/benchmark_cath_s7/3ZXQ.pdb"
+  },
+  {
+   "pdb_id": "2BA2",
+   "chain": "A",
+   "cath_domain_count": 1,
+   "cath_ranges_seqres": [
+    "5-85"
+   ],
+   "resolution": 1.8,
+   "pdb_title": "CRYSTAL STRUCTURE OF THE DUF16 DOMAIN OF MPN010 FROM MYCOPLASMA PNEUMONIAE",
+   "file": "test_data/benchmark_cath_s7/2BA2.pdb"
+  },
+  {
+   "pdb_id": "3CC8",
+   "chain": "A",
+   "cath_domain_count": 1,
+   "cath_ranges_seqres": [
+    "20-230"
+   ],
+   "resolution": 1.64,
+   "pdb_title": "CRYSTAL STRUCTURE OF A PUTATIVE METHYLTRANSFERASE (BCE_1332) FROM BACILLUS CEREUS ATCC 10987 AT 1.64 A RESOLUTION",
+   "file": "test_data/benchmark_cath_s7/3CC8.pdb"
+  },
+  {
+   "pdb_id": "1ZD9",
+   "chain": "A",
+   "cath_domain_count": 1,
+   "cath_ranges_seqres": [
+    "19-184"
+   ],
+   "resolution": 1.7,
+   "pdb_title": "STRUCTURE OF HUMAN ADP-RIBOSYLATION FACTOR-LIKE 10B",
+   "file": "test_data/benchmark_cath_s7/1ZD9.pdb"
+  },
+  {
+   "pdb_id": "6M4F",
+   "chain": "A",
+   "cath_domain_count": 1,
+   "cath_ranges_seqres": [
+    "94-571"
+   ],
+   "resolution": 2.2,
+   "pdb_title": "CRYSTAL STRUCTURE OF THE E496A MUTANT OF HSBGLA",
+   "file": "test_data/benchmark_cath_s7/6M4F.pdb"
+  },
+  {
+   "pdb_id": "4IX7",
+   "chain": "A",
+   "cath_domain_count": 1,
+   "cath_ranges_seqres": [
+    "1-114"
+   ],
+   "resolution": 1.58,
+   "pdb_title": "CRYSTAL STRUCTURE OF THE INSV-BEN DOMAIN COMPLEXED TO ITS DNA TARGET SITE",
+   "file": "test_data/benchmark_cath_s7/4IX7.pdb"
+  },
+  {
+   "pdb_id": "7AOO",
+   "chain": "B",
+   "cath_domain_count": 1,
+   "cath_ranges_seqres": [
+    "16-177"
+   ],
+   "resolution": 1.6,
+   "pdb_title": "PLASMOREDOXIN, A REDOX-ACTIVE PROTEIN UNIQUE FOR MALARIA PARASITES",
+   "file": "test_data/benchmark_cath_s7/7AOO.pdb"
+  },
+  {
+   "pdb_id": "1NBA",
+   "chain": "B",
+   "cath_domain_count": 1,
+   "cath_ranges_seqres": [
+    "8-259"
+   ],
+   "resolution": 2.0,
+   "pdb_title": "CRYSTAL STRUCTURE ANALYSIS, REFINEMENT AND ENZYMATIC REACTION MECHANISM OF N-CARBAMOYLSARCOSINE AMIDOHYDROLASE FROM ARTHROBACTER SP. AT 2.0 ANGSTROMS RESOLUTION",
+   "file": "test_data/benchmark_cath_s7/1NBA.pdb"
+  },
+  {
+   "pdb_id": "3NGG",
+   "chain": "B",
+   "cath_domain_count": 1,
+   "cath_ranges_seqres": [
+    "3-50"
+   ],
+   "resolution": 1.33,
+   "pdb_title": "X-RAY STRUCTURE OF OMWAPRIN",
+   "file": "test_data/benchmark_cath_s7/3NGG.pdb"
+  },
+  {
+   "pdb_id": "3KDJ",
+   "chain": "B",
+   "cath_domain_count": 1,
+   "cath_ranges_seqres": [
+    "10-307"
+   ],
+   "resolution": 1.88,
+   "pdb_title": "COMPLEX STRUCTURE OF (+)-ABA-BOUND PYL1 AND ABI1",
+   "file": "test_data/benchmark_cath_s7/3KDJ.pdb"
+  },
+  {
+   "pdb_id": "5YWT",
+   "chain": "A",
+   "cath_domain_count": 1,
+   "cath_ranges_seqres": [
+    "44-263"
+   ],
+   "resolution": 1.7,
+   "pdb_title": "CRYSTAL STRUCTURE OF TREX1 IN COMPLEX WITH A DUPLEX DNA WITH 3' OVERHANG",
+   "file": "test_data/benchmark_cath_s7/5YWT.pdb"
+  },
+  {
+   "pdb_id": "6NID",
+   "chain": "B",
+   "cath_domain_count": 1,
+   "cath_ranges_seqres": [
+    "1-88"
+   ],
+   "resolution": 1.86,
+   "pdb_title": "CRYSTAL STRUCTURE OF A HUMAN CALCIUM/CALMODULIN DEPENDENT SERINE PROTEIN KINASE (CASK) PDZ DOMAIN IN COMPLEX WITH NEUREXIN-1 PEPTIDE",
+   "file": "test_data/benchmark_cath_s7/6NID.pdb"
+  },
+  {
+   "pdb_id": "2CX7",
+   "chain": "A",
+   "cath_domain_count": 1,
+   "cath_ranges_seqres": [
+    "2-130"
+   ],
+   "resolution": 1.75,
+   "pdb_title": "CRYSTAL STRUCTURE OF STEROL CARRIER PROTEIN 2",
+   "file": "test_data/benchmark_cath_s7/2CX7.pdb"
+  },
+  {
+   "pdb_id": "4CVN",
+   "chain": "G",
+   "cath_domain_count": 1,
+   "cath_ranges_seqres": [
+    "11-130"
+   ],
+   "resolution": 2.12,
+   "pdb_title": "STRUCTURE OF THE FAP7-RPS14 COMPLEX",
+   "file": "test_data/benchmark_cath_s7/4CVN.pdb"
+  },
+  {
+   "pdb_id": "3WIH",
+   "chain": "A",
+   "cath_domain_count": 1,
+   "cath_ranges_seqres": [
+    "1-96"
+   ],
+   "resolution": 1.7,
+   "pdb_title": "CRYSTAL STRUCTURE OF THE THIRD FIBRONECTIN DOMAIN (FN3) OF HUMAN ROBO1 IN COMPLEX WITH THE FAB FRAGMENT OF MURINE MONOCLONAL ANTIBODY B2212A.",
+   "file": "test_data/benchmark_cath_s7/3WIH.pdb"
+  },
+  {
+   "pdb_id": "7Y8U",
+   "chain": "F",
+   "cath_domain_count": 1,
+   "cath_ranges_seqres": [
+    "2-200"
+   ],
+   "resolution": 2.1,
+   "pdb_title": "CRYSTAL STRUCTURE OF ALBEF HOMOLOG FROM QUASIBACILLUS THERMOTOLERANS",
+   "file": "test_data/benchmark_cath_s7/7Y8U.pdb"
+  },
+  {
+   "pdb_id": "4TLQ",
+   "chain": "B",
+   "cath_domain_count": 1,
+   "cath_ranges_seqres": [
+    "7-89"
+   ],
+   "resolution": 2.5,
+   "pdb_title": "CRYSTAL STRUCTURE OF C-TERMINAL RNA RECOGNITION MOTIF OF HUMAN ELAV TYPE RNA BINDING PROTEIN-3 AT 2.5 ANGSTROM RESOLUTION",
+   "file": "test_data/benchmark_cath_s7/4TLQ.pdb"
+  },
+  {
+   "pdb_id": "1XQ1",
+   "chain": "A",
+   "cath_domain_count": 1,
+   "cath_ranges_seqres": [
+    "7-265"
+   ],
+   "resolution": 2.1,
+   "pdb_title": "X-RAY STRUCTURE OF PUTATIVE TROPINONE REDUCATSE FROM ARABIDOPSIS THALIANA GENE AT1G07440",
+   "file": "test_data/benchmark_cath_s7/1XQ1.pdb"
+  },
+  {
+   "pdb_id": "4KQI",
+   "chain": "A",
+   "cath_domain_count": 2,
+   "cath_ranges_seqres": [
+    "4-57,330-342",
+    "58-329"
+   ],
+   "resolution": 1.4,
+   "pdb_title": "CRYSTAL STRUCTURE OF COBT E317A COMPLEXED WITH ITS REACTION PRODUCTS",
+   "file": "test_data/benchmark_cath_s7/4KQI.pdb"
+  },
+  {
+   "pdb_id": "4LJ9",
+   "chain": "A",
+   "cath_domain_count": 2,
+   "cath_ranges_seqres": [
+    "3-241",
+    "242-334"
+   ],
+   "resolution": 1.7,
+   "pdb_title": "CLPB NBD2 R621Q FROM T. THERMOPHILUS IN COMPLEX WITH AMPPCP",
+   "file": "test_data/benchmark_cath_s7/4LJ9.pdb"
+  },
+  {
+   "pdb_id": "3AXJ",
+   "chain": "B",
+   "cath_domain_count": 2,
+   "cath_ranges_seqres": [
+    "23-197",
+    "198-282"
+   ],
+   "resolution": 2.1,
+   "pdb_title": "HIGH RESOLUTION CRYSTAL STRUCTURE OF C3PO",
+   "file": "test_data/benchmark_cath_s7/3AXJ.pdb"
+  },
+  {
+   "pdb_id": "5WNO",
+   "chain": "A",
+   "cath_domain_count": 2,
+   "cath_ranges_seqres": [
+    "15-104",
+    "105-304"
+   ],
+   "resolution": 2.39,
+   "pdb_title": "CRYSTAL STRUCTURE OF C. ELEGANS LET-23 KINASE DOMAIN COMPLEXED WITH AMP-PNP",
+   "file": "test_data/benchmark_cath_s7/5WNO.pdb"
+  },
+  {
+   "pdb_id": "4K22",
+   "chain": "B",
+   "cath_domain_count": 2,
+   "cath_ranges_seqres": [
+    "2-79,102-184,271-362",
+    "80-101,185-270"
+   ],
+   "resolution": 2.0,
+   "pdb_title": "STRUCTURE OF THE C-TERMINAL TRUNCATED FORM OF E.COLI C5-HYDROXYLASE UBII INVOLVED IN UBIQUINONE (Q8) BIOSYNTHESIS",
+   "file": "test_data/benchmark_cath_s7/4K22.pdb"
+  },
+  {
+   "pdb_id": "5X7Q",
+   "chain": "A",
+   "cath_domain_count": 2,
+   "cath_ranges_seqres": [
+    "23-248",
+    "972-1098"
+   ],
+   "resolution": 1.95,
+   "pdb_title": "CRYSTAL STRUCTURE OF PAENIBACILLUS SP. 598K ALPHA-1,6- GLUCOSYLTRANSFERASE COMPLEXED WITH MALTOHEXAOSE",
+   "file": "test_data/benchmark_cath_s7/5X7Q.pdb"
+  },
+  {
+   "pdb_id": "5DU9",
+   "chain": "B",
+   "cath_domain_count": 2,
+   "cath_ranges_seqres": [
+    "12-226",
+    "230-448"
+   ],
+   "resolution": 1.6,
+   "pdb_title": "FIRST CONDENSATION DOMAIN OF THE CALCIUM-DEPENDENT ANTIBIOTIC SYNTHETASE IN COMPLEX WITH SUBSTRATE ANALOGUE 2A",
+   "file": "test_data/benchmark_cath_s7/5DU9.pdb"
+  },
+  {
+   "pdb_id": "2GAU",
+   "chain": "A",
+   "cath_domain_count": 2,
+   "cath_ranges_seqres": [
+    "10-151",
+    "152-232"
+   ],
+   "resolution": 1.9,
+   "pdb_title": "CRYSTAL STRUCTURE OF TRANSCRIPTIONAL REGULATOR, CRP/FNR FAMILY FROM PORPHYROMONAS GINGIVALIS (APC80792), STRUCTURAL GENOMICS, MCSG",
+   "file": "test_data/benchmark_cath_s7/2GAU.pdb"
+  },
+  {
+   "pdb_id": "3D98",
+   "chain": "A",
+   "cath_domain_count": 2,
+   "cath_ranges_seqres": [
+    "2-239",
+    "240-391"
+   ],
+   "resolution": 2.5,
+   "pdb_title": "CRYSTAL STRUCTURE OF GLMU FROM MYCOBACTERIUM TUBERCULOSIS, LIGAND-FREE FORM",
+   "file": "test_data/benchmark_cath_s7/3D98.pdb"
+  },
+  {
+   "pdb_id": "6LHD",
+   "chain": "A",
+   "cath_domain_count": 2,
+   "cath_ranges_seqres": [
+    "6-145",
+    "192-371"
+   ],
+   "resolution": 2.5,
+   "pdb_title": "CRYSTAL STRUCTURE OF P53/BCL-XL FUSION COMPLEX",
+   "file": "test_data/benchmark_cath_s7/6LHD.pdb"
+  },
+  {
+   "pdb_id": "4PKD",
+   "chain": "B",
+   "cath_domain_count": 2,
+   "cath_ranges_seqres": [
+    "5-102",
+    "154-266"
+   ],
+   "resolution": 2.5,
+   "pdb_title": "U1-70K IN COMPLEX WITH U1 SNRNA STEM-LOOPS 1 AND U1-A RRM IN COMPLEX WITH STEM-LOOP 2",
+   "file": "test_data/benchmark_cath_s7/4PKD.pdb"
+  },
+  {
+   "pdb_id": "6S83",
+   "chain": "B",
+   "cath_domain_count": 2,
+   "cath_ranges_seqres": [
+    "23-27,170-283",
+    "31-157"
+   ],
+   "resolution": 2.34,
+   "pdb_title": "CRYSTAL STRUCTURE OF METHIONINE ADENOSYLTRANSFERASE FROM PYROCOCCUS FURIOSUS IN COMPLEX WITH AMPPCP, SAM, AND PCP",
+   "file": "test_data/benchmark_cath_s7/6S83.pdb"
+  },
+  {
+   "pdb_id": "3ESL",
+   "chain": "A",
+   "cath_domain_count": 2,
+   "cath_ranges_seqres": [
+    "3-77",
+    "79-201"
+   ],
+   "resolution": 1.74,
+   "pdb_title": "CRYSTAL STRUCTURE OF THE CONSERVED N-TERMINAL DOMAIN OF THE MITOTIC CHECKPOINT COMPONENT BUB1",
+   "file": "test_data/benchmark_cath_s7/3ESL.pdb"
+  },
+  {
+   "pdb_id": "7ONF",
+   "chain": "A",
+   "cath_domain_count": 2,
+   "cath_ranges_seqres": [
+    "3-474,808-813",
+    "486-807"
+   ],
+   "resolution": 1.6,
+   "pdb_title": "THE BINDING OF P-COUMAROYL GLUCOSE TO GLYCOGEN PHOSPHORYLASE REVEALS THE RELATIONSHIP BETWEEN STRUCTURAL DATA AND EFFECTS ON CELL METABOLOME",
+   "file": "test_data/benchmark_cath_s7/7ONF.pdb"
+  },
+  {
+   "pdb_id": "4LLA",
+   "chain": "A",
+   "cath_domain_count": 2,
+   "cath_ranges_seqres": [
+    "1-97",
+    "98-198"
+   ],
+   "resolution": 2.5,
+   "pdb_title": "CRYSTAL STRUCTURE OF D3D4 DOMAIN OF THE LILRB2 MOLECULE",
+   "file": "test_data/benchmark_cath_s7/4LLA.pdb"
+  },
+  {
+   "pdb_id": "4QV2",
+   "chain": "A",
+   "cath_domain_count": 2,
+   "cath_ranges_seqres": [
+    "1-58,207-341",
+    "59-206"
+   ],
+   "resolution": 1.68,
+   "pdb_title": "UNLIGANDED CRYSTAL STRUCTURE OF FELINE NOROVIRUS P DOMAIN CO- CRYSTALLIZED WITH HBGA A-TRISACCHARIDE",
+   "file": "test_data/benchmark_cath_s7/4QV2.pdb"
+  },
+  {
+   "pdb_id": "1BXO",
+   "chain": "A",
+   "cath_domain_count": 2,
+   "cath_ranges_seqres": [
+    "6-170",
+    "171-322"
+   ],
+   "resolution": 0.95,
+   "pdb_title": "ACID PROTEINASE (PENICILLOPEPSIN) (E.C.3.4.23.20) COMPLEX WITH PHOSPHONATE INHIBITOR: METHYL CYCLO[(2S)-2-[[(1R)-1-(N-(L-N-(3- METHYLBUTANOYL)VALYL-L-ASPARTYL)AMINO)-3-METHYLBUT YL] HYDROXYPHOSPHINYLOXY]-3-(3-AMINOMETHYL) PHENYLPROPANOATE",
+   "file": "test_data/benchmark_cath_s7/1BXO.pdb"
+  },
+  {
+   "pdb_id": "1OLT",
+   "chain": "A",
+   "cath_domain_count": 2,
+   "cath_ranges_seqres": [
+    "4-363",
+    "364-444"
+   ],
+   "resolution": 2.07,
+   "pdb_title": "COPROPORPHYRINOGEN III OXIDASE (HEMN) FROM ESCHERICHIA COLI IS A RADICAL SAM ENZYME.",
+   "file": "test_data/benchmark_cath_s7/1OLT.pdb"
+  },
+  {
+   "pdb_id": "4QYS",
+   "chain": "B",
+   "cath_domain_count": 2,
+   "cath_ranges_seqres": [
+    "4-14,76-110,237-428",
+    "15-75,111-236"
+   ],
+   "resolution": 1.94,
+   "pdb_title": "TRPB2 ENZYMES",
+   "file": "test_data/benchmark_cath_s7/4QYS.pdb"
+  },
+  {
+   "pdb_id": "3MYU",
+   "chain": "A",
+   "cath_domain_count": 2,
+   "cath_ranges_seqres": [
+    "8-94,282-343",
+    "95-142,143-281"
+   ],
+   "resolution": 1.95,
+   "pdb_title": "MYCOPLASMA GENITALIUM MG289",
+   "file": "test_data/benchmark_cath_s7/3MYU.pdb"
+  },
+  {
+   "pdb_id": "6I9S",
+   "chain": "A",
+   "cath_domain_count": 2,
+   "cath_ranges_seqres": [
+    "16-109",
+    "110-196"
+   ],
+   "resolution": 2.48,
+   "pdb_title": "HROBO2 EXTRACELLULAR DOMAINS 2-3",
+   "file": "test_data/benchmark_cath_s7/6I9S.pdb"
+  },
+  {
+   "pdb_id": "3E61",
+   "chain": "B",
+   "cath_domain_count": 2,
+   "cath_ranges_seqres": [
+    "10-103,230-245",
+    "104-229,259-269"
+   ],
+   "resolution": 2.0,
+   "pdb_title": "CRYSTAL STRUCTURE OF A PUTATIVE TRANSCRIPTIONAL REPRESSOR OF RIBOSE OPERON FROM STAPHYLOCOCCUS SAPROPHYTICUS SUBSP. SAPROPHYTICUS",
+   "file": "test_data/benchmark_cath_s7/3E61.pdb"
+  },
+  {
+   "pdb_id": "5A9U",
+   "chain": "A",
+   "cath_domain_count": 2,
+   "cath_ranges_seqres": [
+    "9-114",
+    "115-305"
+   ],
+   "resolution": 1.6,
+   "pdb_title": "STRUCTURE OF C1156Y MUTANT HUMAN ANAPLASTIC LYMPHOMA KINASE IN COMPLEX WITH PF-06463922 ((10R)-7-AMINO-12-FLUORO-2,10,16-TRIMETHYL- 15-OXO- 10,15,16,17-TETRAHYDRO-2H-8,4-(METHENO)PYRAZOLO(4,3-H)(2,5,11) BENZOXADIAZACYCLOTETRADECINE-3-CARBONITRILE).",
+   "file": "test_data/benchmark_cath_s7/5A9U.pdb"
+  },
+  {
+   "pdb_id": "6R77",
+   "chain": "A",
+   "cath_domain_count": 2,
+   "cath_ranges_seqres": [
+    "21-177,344-368",
+    "178-343"
+   ],
+   "resolution": 2.0,
+   "pdb_title": "CRYSTAL STRUCTURE OF TRANS-3-HYDROXY-L-PROLINE DEHYDRATASE IN COMPLEX WITH SUBSTRATE - CLOSED CONFORMATION",
+   "file": "test_data/benchmark_cath_s7/6R77.pdb"
+  },
+  {
+   "pdb_id": "3TBD",
+   "chain": "A",
+   "cath_domain_count": 2,
+   "cath_ranges_seqres": [
+    "1-24,271-331",
+    "25-270"
+   ],
+   "resolution": 1.8,
+   "pdb_title": "CRYSTAL STRUCTURE OF DOMAIN VI AND LE1 OF HUMAN NETRIN-G2",
+   "file": "test_data/benchmark_cath_s7/3TBD.pdb"
+  },
+  {
+   "pdb_id": "4IV6",
+   "chain": "B",
+   "cath_domain_count": 3,
+   "cath_ranges_seqres": [
+    "6-121",
+    "122-230",
+    "233-381"
+   ],
+   "resolution": 2.0,
+   "pdb_title": "X-RAY CRYSTAL STRUCTURE OF AN ISOVALERYL-COA DEHYDROGENASE FROM MYCOBACTERIUM SMEGMATIS",
+   "file": "test_data/benchmark_cath_s7/4IV6.pdb"
+  },
+  {
+   "pdb_id": "3LOY",
+   "chain": "A",
+   "cath_domain_count": 3,
+   "cath_ranges_seqres": [
+    "1-101",
+    "107-220",
+    "221-633"
+   ],
+   "resolution": 2.0,
+   "pdb_title": "CRYSTAL STRUCTURE OF A COPPER-CONTAINING BENZYLAMINE OXIDASE FROM HANSENULA POLYMORPHA",
+   "file": "test_data/benchmark_cath_s7/3LOY.pdb"
+  },
+  {
+   "pdb_id": "1J6U",
+   "chain": "A",
+   "cath_domain_count": 3,
+   "cath_ranges_seqres": [
+    "14-100",
+    "101-309",
+    "310-458"
+   ],
+   "resolution": 2.3,
+   "pdb_title": "CRYSTAL STRUCTURE OF UDP-N-ACETYLMURAMATE-ALANINE LIGASE MURC (TM0231) FROM THERMOTOGA MARITIMA AT 2.3 A RESOLUTION",
+   "file": "test_data/benchmark_cath_s7/1J6U.pdb"
+  },
+  {
+   "pdb_id": "5NX8",
+   "chain": "C",
+   "cath_domain_count": 3,
+   "cath_ranges_seqres": [
+    "18-111",
+    "112-397,439-476",
+    "398-438"
+   ],
+   "resolution": 1.7,
+   "pdb_title": "CRYSTAL STRUCTURE OF NEANDERTHAL ADENYLOSUCCINATE LYASE (ADSL)",
+   "file": "test_data/benchmark_cath_s7/5NX8.pdb"
+  },
+  {
+   "pdb_id": "3P4T",
+   "chain": "A",
+   "cath_domain_count": 3,
+   "cath_ranges_seqres": [
+    "24-142",
+    "143-248",
+    "251-400"
+   ],
+   "resolution": 1.7,
+   "pdb_title": "CRYSTAL STRUCTURE OF A PUTATIVE ACYL-COA DEHYDROGENASE FROM MYCOBACTERIUM SMEGMATIS",
+   "file": "test_data/benchmark_cath_s7/3P4T.pdb"
+  },
+  {
+   "pdb_id": "4MAM",
+   "chain": "A",
+   "cath_domain_count": 3,
+   "cath_ranges_seqres": [
+    "2-96",
+    "97-177",
+    "178-373"
+   ],
+   "resolution": 1.47,
+   "pdb_title": "THE CRYSTAL STRUCTURE OF PHOSPHORIBOSYLAMINOIMIDAZOLE CARBOXYLASE ATPASE SUBUNIT OF FRANCISELLA TULARENSIS SUBSP. TULARENSIS SCHU S4 IN COMPLEX WITH AN ADP ANALOG, AMP-CP",
+   "file": "test_data/benchmark_cath_s7/4MAM.pdb"
+  },
+  {
+   "pdb_id": "1MW7",
+   "chain": "A",
+   "cath_domain_count": 3,
+   "cath_ranges_seqres": [
+    "21-78",
+    "79-130,206-240",
+    "131-205"
+   ],
+   "resolution": 2.0,
+   "pdb_title": "X-RAY STRUCTURE OF Y162_HELPY NORTHEAST STRUCTURAL GENOMICS CONSORTIUM TARGET PR6",
+   "file": "test_data/benchmark_cath_s7/1MW7.pdb"
+  },
+  {
+   "pdb_id": "2XQH",
+   "chain": "A",
+   "cath_domain_count": 3,
+   "cath_ranges_seqres": [
+    "23-157",
+    "158-213",
+    "214-280"
+   ],
+   "resolution": 1.99,
+   "pdb_title": "CRYSTAL STRUCTURE OF AN IMMUNOGLOBULIN-BINDING FRAGMENT OF THE TRIMERIC AUTOTRANSPORTER ADHESIN EIBD",
+   "file": "test_data/benchmark_cath_s7/2XQH.pdb"
+  },
+  {
+   "pdb_id": "5AF7",
+   "chain": "B",
+   "cath_domain_count": 3,
+   "cath_ranges_seqres": [
+    "6-115",
+    "120-233",
+    "234-381"
+   ],
+   "resolution": 1.89,
+   "pdb_title": "3-SULFINOPROPIONYL-COENZYME A (3SP-COA) DESULFINASE FROM ADVENELLA MIMIGARDEFORDENSIS DPN7T: CRYSTAL STRUCTURE AND FUNCTION OF A DESULFINASE WITH AN ACYL-COA DEHYDROGENASE FOLD. NATIVE CRYSTAL STRUCTURE",
+   "file": "test_data/benchmark_cath_s7/5AF7.pdb"
+  },
+  {
+   "pdb_id": "3KLJ",
+   "chain": "A",
+   "cath_domain_count": 3,
+   "cath_ranges_seqres": [
+    "8-117,228-302",
+    "118-227",
+    "303-385"
+   ],
+   "resolution": 2.1,
+   "pdb_title": "CRYSTAL STRUCTURE OF NADH:RUBREDOXIN OXIDOREDUCTASE FROM CLOSTRIDIUM ACETOBUTYLICUM",
+   "file": "test_data/benchmark_cath_s7/3KLJ.pdb"
+  },
+  {
+   "pdb_id": "3AX6",
+   "chain": "A",
+   "cath_domain_count": 3,
+   "cath_ranges_seqres": [
+    "2-109",
+    "110-171",
+    "172-367"
+   ],
+   "resolution": 2.2,
+   "pdb_title": "CRYSTAL STRUCTURE OF N5-CARBOXYAMINOIMIDAZOLE RIBONUCLEOTIDE SYNTHETASE FROM THERMOTOGA MARITIMA",
+   "file": "test_data/benchmark_cath_s7/3AX6.pdb"
+  },
+  {
+   "pdb_id": "7AHS",
+   "chain": "A",
+   "cath_domain_count": 3,
+   "cath_ranges_seqres": [
+    "5-92",
+    "96-179",
+    "185-272"
+   ],
+   "resolution": 2.05,
+   "pdb_title": "TITIN-N2A IG81-IG83",
+   "file": "test_data/benchmark_cath_s7/7AHS.pdb"
+  },
+  {
+   "pdb_id": "4C12",
+   "chain": "A",
+   "cath_domain_count": 3,
+   "cath_ranges_seqres": [
+    "1-98",
+    "99-336",
+    "337-493"
+   ],
+   "resolution": 1.8,
+   "pdb_title": "X-RAY CRYSTAL STRUCTURE OF STAPHYLOCOCCUS AUREUS MURE WITH UDP-MURNAC- ALA-GLU-LYS AND ADP",
+   "file": "test_data/benchmark_cath_s7/4C12.pdb"
+  },
+  {
+   "pdb_id": "4E8D",
+   "chain": "A",
+   "cath_domain_count": 3,
+   "cath_ranges_seqres": [
+    "2-274",
+    "275-350,489-591",
+    "351-488"
+   ],
+   "resolution": 1.8,
+   "pdb_title": "CRYSTAL STRUCTURE OF STREPTOCOCCAL BETA-GALACTOSIDASE",
+   "file": "test_data/benchmark_cath_s7/4E8D.pdb"
+  },
+  {
+   "pdb_id": "3JSZ",
+   "chain": "A",
+   "cath_domain_count": 3,
+   "cath_ranges_seqres": [
+    "6-112",
+    "113-321,446-525",
+    "322-445"
+   ],
+   "resolution": 1.7,
+   "pdb_title": "LEGIONELLA PNEUMOPHILA GLUCOSYLTRANSFERASE LGT1 N293A WITH UDP-GLC",
+   "file": "test_data/benchmark_cath_s7/3JSZ.pdb"
+  },
+  {
+   "pdb_id": "4IA6",
+   "chain": "A",
+   "cath_domain_count": 3,
+   "cath_ranges_seqres": [
+    "1-119,216-336,466-538",
+    "120-135,337-465",
+    "136-215,539-591"
+   ],
+   "resolution": 1.8,
+   "pdb_title": "HYDRATASE FROM LACTOBACILLUS ACIDOPHILUS IN A LIGAND BOUND FORM (LA LAH)",
+   "file": "test_data/benchmark_cath_s7/4IA6.pdb"
+  },
+  {
+   "pdb_id": "5J3B",
+   "chain": "A",
+   "cath_domain_count": 3,
+   "cath_ranges_seqres": [
+    "10-73",
+    "74-139",
+    "140-197"
+   ],
+   "resolution": 2.3,
+   "pdb_title": "STRUCTURE OF TRANSLATION ELONGATION FACTOR P FROM ACINETOBACTER BAUMANNII",
+   "file": "test_data/benchmark_cath_s7/5J3B.pdb"
+  },
+  {
+   "pdb_id": "1Y8Q",
+   "chain": "D",
+   "cath_domain_count": 3,
+   "cath_ranges_seqres": [
+    "4-167,383-445",
+    "168-382",
+    "446-550"
+   ],
+   "resolution": 2.25,
+   "pdb_title": "SUMO E1 ACTIVATING ENZYME SAE1-SAE2-MG-ATP COMPLEX",
+   "file": "test_data/benchmark_cath_s7/1Y8Q.pdb"
+  },
+  {
+   "pdb_id": "4TQ1",
+   "chain": "A",
+   "cath_domain_count": 3,
+   "cath_ranges_seqres": [
+    "17-28,189-285",
+    "29-130",
+    "131-188"
+   ],
+   "resolution": 1.8,
+   "pdb_title": "CRYSTAL STRUCTURE OF HUMAN ATG5-TECAIR",
+   "file": "test_data/benchmark_cath_s7/4TQ1.pdb"
+  },
+  {
+   "pdb_id": "5AHK",
+   "chain": "A",
+   "cath_domain_count": 3,
+   "cath_ranges_seqres": [
+    "21-203",
+    "214-381,570-585",
+    "382-569"
+   ],
+   "resolution": 1.55,
+   "pdb_title": "CRYSTAL STRUCTURE OF ACETOHYDROXY ACID SYNTHASE PF5 FROM PSEUDOMONAS PROTEGENS",
+   "file": "test_data/benchmark_cath_s7/5AHK.pdb"
+  },
+  {
+   "pdb_id": "5FWS",
+   "chain": "A",
+   "cath_domain_count": 3,
+   "cath_ranges_seqres": [
+    "41-123",
+    "124-223",
+    "224-333"
+   ],
+   "resolution": 1.9,
+   "pdb_title": "WNT MODULATOR KREMEN CRYSTAL FORM I AT 1.90A",
+   "file": "test_data/benchmark_cath_s7/5FWS.pdb"
+  },
+  {
+   "pdb_id": "2YKO",
+   "chain": "A",
+   "cath_domain_count": 3,
+   "cath_ranges_seqres": [
+    "7-50",
+    "51-149",
+    "150-219"
+   ],
+   "resolution": 2.1,
+   "pdb_title": "STRUCTURE OF THE HUMAN LINE-1 ORF1P TRIMER",
+   "file": "test_data/benchmark_cath_s7/2YKO.pdb"
+  },
+  {
+   "pdb_id": "3CI0",
+   "chain": "K",
+   "cath_domain_count": 3,
+   "cath_ranges_seqres": [
+    "11-73,257-297",
+    "74-186",
+    "187-256"
+   ],
+   "resolution": 2.2,
+   "pdb_title": "THE CRYSTAL STRUCTURE OF THE GSPK-GSPI-GSPJ COMPLEX FROM ENTEROTOXIGENIC ESCHERICHIA COLI TYPE 2 SECRETION SYSTEM",
+   "file": "test_data/benchmark_cath_s7/3CI0.pdb"
+  },
+  {
+   "pdb_id": "2DYM",
+   "chain": "C",
+   "cath_domain_count": 3,
+   "cath_ranges_seqres": [
+    "15-136",
+    "137-196",
+    "199-286"
+   ],
+   "resolution": 2.2,
+   "pdb_title": "THE CRYSTAL STRUCTURE OF SACCHAROMYCES CEREVISIAE ATG5- ATG16(1-46) COMPLEX",
+   "file": "test_data/benchmark_cath_s7/2DYM.pdb"
+  },
+  {
+   "pdb_id": "3UJH",
+   "chain": "A",
+   "cath_domain_count": 3,
+   "cath_ranges_seqres": [
+    "1-100,304-519",
+    "101-303",
+    "520-566"
+   ],
+   "resolution": 2.1,
+   "pdb_title": "CRYSTAL STRUCTURE OF SUBSTRATE-BOUND GLUCOSE-6-PHOSPHATE ISOMERASE FROM TOXOPLASMA GONDII",
+   "file": "test_data/benchmark_cath_s7/3UJH.pdb"
+  },
+  {
+   "pdb_id": "2UXW",
+   "chain": "A",
+   "cath_domain_count": 4,
+   "cath_ranges_seqres": [
+    "21-42,279-442",
+    "43-163",
+    "164-278",
+    "469-598"
+   ],
+   "resolution": 1.45,
+   "pdb_title": "CRYSTAL STRUCTURE OF HUMAN VERY LONG CHAIN ACYL-COA DEHYDROGENASE (ACADVL)",
+   "file": "test_data/benchmark_cath_s7/2UXW.pdb"
+  },
+  {
+   "pdb_id": "1I7D",
+   "chain": "A",
+   "cath_domain_count": 4,
+   "cath_ranges_seqres": [
+    "1-156",
+    "157-216,489-608",
+    "218-287,418-488",
+    "290-416"
+   ],
+   "resolution": 2.05,
+   "pdb_title": "NONCOVALENT COMPLEX OF E.COLI DNA TOPOISOMERASE III WITH AN 8-BASE SINGLE-STRANDED DNA OLIGONUCLEOTIDE",
+   "file": "test_data/benchmark_cath_s7/1I7D.pdb"
+  },
+  {
+   "pdb_id": "2OBE",
+   "chain": "A",
+   "cath_domain_count": 4,
+   "cath_ranges_seqres": [
+    "59-116,303-380,520-627,902-922",
+    "117-302",
+    "381-389,443-519,779-844",
+    "628-778,845-901"
+   ],
+   "resolution": 2.1,
+   "pdb_title": "CRYSTAL STRUCTURE OF CHIMPANZEE ADENOVIRUS (TYPE 68/SIMIAN 25) MAJOR COAT PROTEIN HEXON",
+   "file": "test_data/benchmark_cath_s7/2OBE.pdb"
+  },
+  {
+   "pdb_id": "4YAR",
+   "chain": "A",
+   "cath_domain_count": 4,
+   "cath_ranges_seqres": [
+    "3-69,409-431",
+    "70-81,298-408",
+    "82-205",
+    "206-297"
+   ],
+   "resolution": 1.75,
+   "pdb_title": "2-HYDROXYETHYLPHOSPHONATE DIOXYGENASE (HEPD) E176H",
+   "file": "test_data/benchmark_cath_s7/4YAR.pdb"
+  },
+  {
+   "pdb_id": "4A15",
+   "chain": "A",
+   "cath_domain_count": 4,
+   "cath_ranges_seqres": [
+    "5-86,168-225,366-409",
+    "87-167",
+    "226-365",
+    "410-615"
+   ],
+   "resolution": 2.2,
+   "pdb_title": "CRYSTAL STRUCTURE OF AN XPD DNA COMPLEX",
+   "file": "test_data/benchmark_cath_s7/4A15.pdb"
+  },
+  {
+   "pdb_id": "1MMD",
+   "chain": "A",
+   "cath_domain_count": 6,
+   "cath_ranges_seqres": [
+    "33-80",
+    "88-275,444-458,649-690",
+    "276-335",
+    "337-443,591-620",
+    "463-590,627-648",
+    "692-759"
+   ],
+   "resolution": 2.0,
+   "pdb_title": "TRUNCATED HEAD OF MYOSIN FROM DICTYOSTELIUM DISCOIDEUM COMPLEXED WITH MGADP-BEF3",
+   "file": "test_data/benchmark_cath_s7/1MMD.pdb"
+  },
+  {
+   "pdb_id": "2RA1",
+   "chain": "A",
+   "cath_domain_count": 5,
+   "cath_ranges_seqres": [
+    "1-98",
+    "99-166",
+    "167-229",
+    "230-326",
+    "327-412"
+   ],
+   "resolution": 2.41,
+   "pdb_title": "CRYSTAL STRUCTURE OF THE N-TERMINAL PART OF THE BACTERIAL S-LAYER PROTEIN SBSC",
+   "file": "test_data/benchmark_cath_s7/2RA1.pdb"
+  },
+  {
+   "pdb_id": "2IW3",
+   "chain": "A",
+   "cath_domain_count": 5,
+   "cath_ranges_seqres": [
+    "7-333",
+    "334-423",
+    "424-568,569-642",
+    "643-766,876-979",
+    "767-875"
+   ],
+   "resolution": 2.4,
+   "pdb_title": "ELONGATION FACTOR 3 IN COMPLEX WITH ADP",
+   "file": "test_data/benchmark_cath_s7/2IW3.pdb"
+  },
+  {
+   "pdb_id": "3L4Y",
+   "chain": "A",
+   "cath_domain_count": 5,
+   "cath_ranges_seqres": [
+    "7-45",
+    "46-283",
+    "284-633",
+    "634-731",
+    "732-870"
+   ],
+   "resolution": 1.8,
+   "pdb_title": "CRYSTAL COMPLEX OF N-TERMINAL HUMAN MALTASE-GLUCOAMYLASE WITH NR4-8II",
+   "file": "test_data/benchmark_cath_s7/3L4Y.pdb"
+  },
+  {
+   "pdb_id": "6J33",
+   "chain": "B",
+   "cath_domain_count": 5,
+   "cath_ranges_seqres": [
+    "1-135",
+    "136-245",
+    "246-364",
+    "365-944",
+    "945-1053"
+   ],
+   "resolution": 1.3,
+   "pdb_title": "CRYSTAL STRUCTURE OF LIGAND-FREE OF PULA FROM KLEBSIELLA PNEUMONIAE",
+   "file": "test_data/benchmark_cath_s7/6J33.pdb"
+  },
+  {
+   "pdb_id": "4DX5",
+   "chain": "A",
+   "cath_domain_count": 8,
+   "cath_ranges_seqres": [
+    "1-37,329-514",
+    "38-132,813-820",
+    "133-179,276-328",
+    "180-275",
+    "515-568,865-1044",
+    "569-673",
+    "674-723,821-864",
+    "724-812"
+   ],
+   "resolution": 1.9,
+   "pdb_title": "TRANSPORT OF DRUGS BY THE MULTIDRUG TRANSPORTER ACRB INVOLVES AN ACCESS AND A DEEP BINDING POCKET THAT ARE SEPARATED BY A SWITCH-LOOP",
+   "file": "test_data/benchmark_cath_s7/4DX5.pdb"
+  },
+  {
+   "pdb_id": "3ISN",
+   "chain": "D",
+   "cath_domain_count": 4,
+   "cath_ranges_seqres": [
+    "1-93,116-156",
+    "94-115,157-239",
+    "240-319",
+    "320-424"
+   ],
+   "resolution": 2.5,
+   "pdb_title": "CRYSTAL STRUCTURE OF HIV-1 RT BOUND TO A 6-VINYLPYRIMIDINE INHIBITOR",
+   "file": "test_data/benchmark_cath_s7/3ISN.pdb"
+  },
+  {
+   "pdb_id": "4PFO",
+   "chain": "A",
+   "cath_domain_count": 6,
+   "cath_ranges_seqres": [
+    "4-49",
+    "50-241,442-461,661-703",
+    "242-326",
+    "327-441,601-621",
+    "462-600,637-660",
+    "704-788"
+   ],
+   "resolution": 1.75,
+   "pdb_title": "MYOSIN VI MOTOR DOMAIN IN THE PI RELEASE STATE, SPACE GROUP P212121",
+   "file": "test_data/benchmark_cath_s7/4PFO.pdb"
+  },
+  {
+   "pdb_id": "2ZXI",
+   "chain": "A",
+   "cath_domain_count": 4,
+   "cath_ranges_seqres": [
+    "19-222,368-485",
+    "223-367",
+    "486-582",
+    "583-635"
+   ],
+   "resolution": 2.3,
+   "pdb_title": "STRUCTURE OF AQUIFEX AEOLICUS GIDA IN THE FORM II CRYSTAL",
+   "file": "test_data/benchmark_cath_s7/2ZXI.pdb"
+  },
+  {
+   "pdb_id": "1RT8",
+   "chain": "A",
+   "cath_domain_count": 4,
+   "cath_ranges_seqres": [
+    "9-136",
+    "153-267",
+    "281-397",
+    "399-513"
+   ],
+   "resolution": 2.0,
+   "pdb_title": "CRYSTAL STRUCTURE OF THE ACTIN-CROSSLINKING CORE OF SCHIZOSACCHAROMYCES POMBE FIMBRIN",
+   "file": "test_data/benchmark_cath_s7/1RT8.pdb"
+  },
+  {
+   "pdb_id": "5DLT",
+   "chain": "A",
+   "cath_domain_count": 4,
+   "cath_ranges_seqres": [
+    "21-59",
+    "60-105",
+    "106-504",
+    "505-825"
+   ],
+   "resolution": 1.6,
+   "pdb_title": "CRYSTAL STRUCTURE OF AUTOTAXIN (ENPP2) WITH 7-ALPHA-HYDROXYCHOLESTEROL",
+   "file": "test_data/benchmark_cath_s7/5DLT.pdb"
+  },
+  {
+   "pdb_id": "7KLF",
+   "chain": "A",
+   "cath_domain_count": 4,
+   "cath_ranges_seqres": [
+    "3-11,79-171",
+    "12-78",
+    "172-230",
+    "244-340"
+   ],
+   "resolution": 2.3,
+   "pdb_title": "TERNARY STRUCTURE OF DPO4 BOUND TO G IN THE TEMPLATE BASE PAIRED WITH INCOMING DCTP",
+   "file": "test_data/benchmark_cath_s7/7KLF.pdb"
+  },
+  {
+   "pdb_id": "3BMV",
+   "chain": "A",
+   "cath_domain_count": 4,
+   "cath_ranges_seqres": [
+    "1-400",
+    "401-495",
+    "496-579",
+    "580-682"
+   ],
+   "resolution": 1.6,
+   "pdb_title": "CYCLODEXTRIN GLYCOSYL TRANSFERASE FROM THERMOANEROBACTERIUM THERMOSULFURIGENES EM1 MUTANT S77P",
+   "file": "test_data/benchmark_cath_s7/3BMV.pdb"
+  },
+  {
+   "pdb_id": "3AFH",
+   "chain": "A",
+   "cath_domain_count": 5,
+   "cath_ranges_seqres": [
+    "25-94,199-249",
+    "95-198",
+    "250-332",
+    "333-382",
+    "383-487"
+   ],
+   "resolution": 2.0,
+   "pdb_title": "CRYSTAL STRUCTURE OF THERMOTOGA MARITIMA NONDISCRIMINATING GLUTAMYL- TRNA SYNTHETASE IN COMPLEX WITH A GLUTAMYL-AMP ANALOG",
+   "file": "test_data/benchmark_cath_s7/3AFH.pdb"
+  },
+  {
+   "pdb_id": "2VZS",
+   "chain": "A",
+   "cath_domain_count": 5,
+   "cath_ranges_seqres": [
+    "42-225",
+    "226-335",
+    "336-674",
+    "675-797",
+    "798-899"
+   ],
+   "resolution": 1.85,
+   "pdb_title": "CHITOSAN PRODUCT COMPLEX OF AMYCOLATOPSIS ORIENTALIS EXO-CHITOSANASE CSXA",
+   "file": "test_data/benchmark_cath_s7/2VZS.pdb"
+  },
+  {
+   "pdb_id": "4IIH",
+   "chain": "B",
+   "cath_domain_count": 4,
+   "cath_ranges_seqres": [
+    "3-329",
+    "366-637",
+    "649-734",
+    "735-841"
+   ],
+   "resolution": 2.0,
+   "pdb_title": "CRYSTAL STRUCTURE OF BETA-GLUCOSIDASE 1 FROM ASPERGILLUS ACULEATUS IN COMPLEX WITH THIOCELLOBIOSE",
+   "file": "test_data/benchmark_cath_s7/4IIH.pdb"
+  },
+  {
+   "pdb_id": "3IC9",
+   "chain": "A",
+   "cath_domain_count": 4,
+   "cath_ranges_seqres": [
+    "5-39,110-148,271-347",
+    "40-109",
+    "149-270",
+    "348-473"
+   ],
+   "resolution": 2.15,
+   "pdb_title": "THE STRUCTURE OF DIHYDROLIPOAMIDE DEHYDROGENASE FROM COLWELLIA PSYCHRERYTHRAEA 34H.",
+   "file": "test_data/benchmark_cath_s7/3IC9.pdb"
+  },
+  {
+   "pdb_id": "1T3Q",
+   "chain": "B",
+   "cath_domain_count": 5,
+   "cath_ranges_seqres": [
+    "41-153",
+    "154-196,294-423",
+    "197-293",
+    "424-466,636-786",
+    "467-635"
+   ],
+   "resolution": 1.8,
+   "pdb_title": "CRYSTAL STRUCTURE OF QUINOLINE 2-OXIDOREDUCTASE FROM PSEUDOMONAS PUTIDA 86",
+   "file": "test_data/benchmark_cath_s7/1T3Q.pdb"
+  },
+  {
+   "pdb_id": "4AGS",
+   "chain": "A",
+   "cath_domain_count": 4,
+   "cath_ranges_seqres": [
+    "25-109",
+    "111-245",
+    "248-332",
+    "333-469"
+   ],
+   "resolution": 2.3,
+   "pdb_title": "LEISHMANIA TDR1 - A UNIQUE TRIMERIC GLUTATHIONE TRANSFERASE",
+   "file": "test_data/benchmark_cath_s7/4AGS.pdb"
+  },
+  {
+   "pdb_id": "4AMW",
+   "chain": "A",
+   "cath_domain_count": 4,
+   "cath_ranges_seqres": [
+    "3-320",
+    "321-808",
+    "809-879",
+    "880-1027"
+   ],
+   "resolution": 1.9,
+   "pdb_title": "CRYSTAL STRUCTURE OF THE GRACILARIOPSIS LEMANEIFORMIS ALPHA-1,4- GLUCAN LYASE COVALENT INTERMEDIATE COMPLEX WITH 5-FLUORO-IDOSYL- FLUORIDE",
+   "file": "test_data/benchmark_cath_s7/4AMW.pdb"
+  }
+ ]
+}

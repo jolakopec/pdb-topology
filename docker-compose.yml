@@ -1,0 +1,8 @@
+services:
+  pdb-topology:
+    build: .
+    image: pdb-topology:latest
+    volumes:
+      - ./test_data:/data
+      - ./:/work
+    working_dir: /work

@@ -1,0 +1,25 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+.DS_Store
+*.png
+*.jpg
+.env
+.venv
+
+# Output and temporary files
+test_output/
+test_data/experiments/
+test_data/cath/*.txt
+test_data/benchmark_cath*/*
+!test_data/benchmark_cath*/benchmark.json
+test_data/designs_rbx1/
+test_data/fold_refs/
+
+# README images (the rule above ignores all other PNGs)
+!docs/images/*.png
+.pytest_cache/
